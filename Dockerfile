@@ -1,14 +1,14 @@
 # Make sure the .env file is configured before building the application. Some
 # variables will be used for prerendering and build time substitution.
 
-FROM git.zarantonello.dev/projects/events-cash-register-ci:v2026.11.26.1@sha256:f709bea19d855ca7b4147efea629155b0daa5621df28e93226d15374a3fb6672 AS pruner
+FROM git.zarantonello.dev/projects/events-cash-register-ci:v2026.12.04.1@sha256:c6e30e5b134f875123b279ffe58ef6a948d07b84b06bb4bb615ca62de6bcfba6 AS pruner
 
 WORKDIR /srv
 
 COPY . .
 RUN turbo prune --docker @workspace/website
 
-FROM git.zarantonello.dev/projects/events-cash-register-ci:v2026.11.26.1@sha256:f709bea19d855ca7b4147efea629155b0daa5621df28e93226d15374a3fb6672 AS builder
+FROM git.zarantonello.dev/projects/events-cash-register-ci:v2026.12.04.1@sha256:c6e30e5b134f875123b279ffe58ef6a948d07b84b06bb4bb615ca62de6bcfba6 AS builder
 
 WORKDIR /srv
 
