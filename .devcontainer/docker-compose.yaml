@@ -1,6 +1,6 @@
 services:
   cups:
-    image: git.zarantonello.dev/projects/events-cash-register-cups:v2026.12.04.1@sha256:c651ba47ba5092119feb92ea92538b00a85b59f54da7561dbdd3bfe4cea0b2c7
+    image: git.zarantonello.dev/projects/events-cash-register-cups:v2026.12.04.2@sha256:991165834aa4d9340a6f7a909a237eeddf9e9b49469543d7c92bc59ef498444c
     volumes:
       - ../data/receipts:/var/spool/ippeveprinter:z
 
