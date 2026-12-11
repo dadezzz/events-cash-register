@@ -12,5 +12,5 @@
     "@biomejs/biome": "2.6.10",
     "turbo": "2.11.14"
   },
-  "packageManager": "pnpm@12.27.0"
+  "packageManager": "pnpm@12.28.0"
 }
